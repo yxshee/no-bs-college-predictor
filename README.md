@@ -140,7 +140,7 @@ no-bs-college-predictor/
 |------------|---------|
 | **React 18** | UI framework with modern hooks & concurrent features |
 | **CSS Variables** | Dynamic theming and consistent styling |
-| **Create React App 5** | Zero-config build tooling |
+| **Vite** | Fast dev server and production build tooling |
 | **Netlify** | Continuous deployment & global CDN |
 
 ---
